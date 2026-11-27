@@ -22,12 +22,16 @@ const arafat = {
 
 <table>
   <tr><th align="left">project</th><th align="left">what it does</th><th></th></tr>
-  <tr><td><b><a href="https://flightmeta.arafatcodes.dev/">Flight Ticket Meta Search</a></b></td><td align="justify">Big Data pipeline on Hadoop and Spark, internship project rated Excellent</td><td></td></tr>
+  <tr><td><b><a href="https://flightmeta.arafatcodes.dev/">Flight Ticket Meta Search</a></b></td><td align="justify">Big Data analytics over 82M+ flight itineraries, internship project rated Excellent</td><td><a href="https://github.com/arafat0924/Ticket-meta">code</a></td></tr>
   <tr><td><b><a href="https://aigc.arafatcodes.dev/">AIGC Detector</a></b></td><td align="justify">Tells AI generated images from real photos</td><td><a href="https://github.com/arafat0924/AIGC-Detector">code</a></td></tr>
   <tr><td><b><a href="https://cornrust.arafatcodes.dev/">Corn Rust</a></b></td><td align="justify">Plant disease classifier that shows where it looked</td><td><a href="https://github.com/arafat0924/corn-rust">code</a></td></tr>
   <tr><td><b><a href="https://cfrfs.arafatcodes.dev/">C‑FRFS</a></b></td><td align="justify">Stable feature selection for network intrusion detection</td><td><a href="https://github.com/arafat0924/c-frfs-Granular-Computing-">code</a></td></tr>
   <tr><td><b><a href="https://studybuddy.arafatcodes.dev/">Study Buddy</a></b></td><td align="justify">File tools for students that never upload your files</td><td><a href="https://github.com/arafat0924/Study-Buddy">code</a></td></tr>
   <tr><td><b><a href="https://sosp.help/">The Integrity Times</a></b></td><td align="justify">Newspaper and donation system for a charity I helped found</td><td></td></tr>
+  <tr><td><b><a href="https://environment.arafatcodes.dev/">A Day Like Any Other</a></b></td><td align="justify">Browser game about the hidden environmental cost of everyday tasks</td><td><a href="https://github.com/arafat0924/environment-game">code</a></td></tr>
+  <tr><td><b><a href="https://github.com/arafat0924/ocean-cleaner">Ocean Cleaner</a></b></td><td align="justify">Arcade game about cleaning the ocean, 100 levels with a boss on every tenth</td><td><a href="https://github.com/arafat0924/ocean-cleaner">code</a></td></tr>
+  <tr><td><b><a href="https://github.com/arafat0924/deep-learning-projects">Deep Learning Projects</a></b></td><td align="justify">Neural networks written from scratch, from backpropagation to a small GPT</td><td><a href="https://github.com/arafat0924/deep-learning-projects">code</a></td></tr>
+  <tr><td><b><a href="https://github.com/arafat0924/easyx-games">EasyX Games</a></b></td><td align="justify">Thirteen 2D games in C++ with sprite animation and enemy AI</td><td><a href="https://github.com/arafat0924/easyx-games">code</a></td></tr>
 </table>
 
 <br>
